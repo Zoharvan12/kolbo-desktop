@@ -9,6 +9,7 @@ const { setTimeout: delay } = require('timers/promises');
 
 const MAX_BYTES = 500 * 1024 * 1024;
 const MEDIA_HOSTS = new Set(['media.kolbo.ai', 'media-staging.kolbo.ai', 'media-dev.kolbo.ai',
+  'cdn.kolbo.ai', 'media-sapir.kolbo.ai',
   'kolboai-production.ams3.digitaloceanspaces.com', 'kolboai-production.ams3.cdn.digitaloceanspaces.com',
   'kolboai-development.ams3.digitaloceanspaces.com', 'kolboai-development.ams3.cdn.digitaloceanspaces.com',
   'kolboai-staging.ams3.digitaloceanspaces.com', 'kolboai-staging.ams3.cdn.digitaloceanspaces.com']);
