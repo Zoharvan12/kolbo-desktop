@@ -113,6 +113,10 @@
       ],
       "icon": "assets/icon.ico",
       "artifactName": "${productName}-Setup-${version}.${ext}",
+      "signExts": [
+        ".dll",
+        ".node"
+      ],
       "verifyUpdateCodeSignature": false
     },
     "nsis": {
